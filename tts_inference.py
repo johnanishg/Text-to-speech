@@ -79,5 +79,5 @@ def generate_speech(text, output_file="output.wav"):
     return output_file
 
 # Usage
-text = "Hello Udbhav, how are you doing today?"
+text = "Hello John, how are you doing today?"
 output_file = generate_speech(text, "speech_output.wav")
